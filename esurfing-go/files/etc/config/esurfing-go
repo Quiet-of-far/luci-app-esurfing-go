@@ -1,0 +1,13 @@
+config service 'main'
+	option enabled '0'
+	option check_interval '10000'
+	option retry_interval '10000'
+
+config account
+	option enabled '1'
+	option username ''
+	option password ''
+	option bind_interface ''
+	option dns_address ''
+	option check_interval ''
+	option retry_interval ''

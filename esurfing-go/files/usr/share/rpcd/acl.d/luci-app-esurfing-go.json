@@ -1,0 +1,20 @@
+{
+  "luci-app-esurfing-go": {
+    "description": "Grant access to esurfing-go UCI configuration",
+    "read": {
+      "uci": [
+        "esurfing-go"
+      ]
+    },
+    "write": {
+      "uci": [
+        "esurfing-go"
+      ],
+      "file": {
+        "/etc/init.d/esurfing-go": [
+          "exec"
+        ]
+      }
+    }
+  }
+}
