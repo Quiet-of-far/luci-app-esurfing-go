@@ -3,19 +3,20 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=esurfing-go
 PKG_VERSION:=25.11.4
 PKG_RELEASE:=1
-PKGARCH:=x86_64
 
 include $(INCLUDE_DIR)/package.mk
 
 define Package/esurfing-go
   SECTION:=net
   CATEGORY:=Network
+	PKGARCH:=all
 	TITLE:=Esurfing campus authentication client
-	DEPENDS:=+libc +libubox +luci-base +luci-compat +rpcd +rpcd-mod-file
+	DEPENDS:=+libubox +luci-base +luci-compat +rpcd +rpcd-mod-file +uclient-fetch +ca-bundle
 endef
 
 define Package/esurfing-go/description
- A prebuilt China Telecom campus authentication client with OpenWrt UCI integration.
+ Architecture-independent LuCI frontend and service wrapper for Esurfing-go.
+ Core binary is installed later by online download or offline upload in LuCI.
 endef
 
 define Build/Compile
@@ -26,8 +27,6 @@ define Package/esurfing-go/conffiles
 endef
 
 define Package/esurfing-go/install
-	$(INSTALL_DIR) $(1)/usr/bin
-	$(INSTALL_BIN) ./files/usr/bin/esurfing-go $(1)/usr/bin/esurfing-go
 	$(INSTALL_DIR) $(1)/etc/config
 	$(INSTALL_CONF) ./files/etc/config/esurfing-go $(1)/etc/config/esurfing-go
 	$(INSTALL_DIR) $(1)/etc/init.d

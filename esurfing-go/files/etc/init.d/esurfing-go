@@ -5,7 +5,7 @@ START=95
 STOP=10
 
 SERVICE_NAME="esurfing-go"
-BINARY="/usr/bin/esurfing-go"
+BINARY="/usr/bin/Esurfing-go"
 RUNTIME_DIR="/var/etc/esurfing-go"
 RUNTIME_CONFIG="$RUNTIME_DIR/config.json"
 GENERATOR="/usr/share/esurfing-go/gen_config.sh"

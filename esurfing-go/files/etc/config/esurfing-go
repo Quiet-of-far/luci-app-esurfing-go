@@ -2,6 +2,7 @@ config service 'main'
 	option enabled '0'
 	option check_interval '10000'
 	option retry_interval '10000'
+	option core_arch 'amd64'
 
 config account
 	option enabled '1'
