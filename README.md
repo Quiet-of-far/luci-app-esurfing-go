@@ -6,9 +6,10 @@
 
 ## 快速开始
 
-从本项目的Releases下载最新的ipk，上传至OpenWrt安装  
+从本项目的Releases[下载最新的ipk](https://github.com/Quiet-of-far/luci-app-esurfing-go/releases/download/v2/esurfing-go_25.11.4-r1_all.ipk)，上传至OpenWrt安装  
 随后在服务一栏找到Esurfing-go，选择对应架构的核心在线安装，勾选启用服务，填写好参数信息后保存并应用即可  
-注意，如果你无法在认证前获取到网络或难以访问GitHub，请提前[下载Esurfing-go核心](https://github.com/DreamwareN/Esurfing-go/releases)手动上传
+填写参数前请先查阅[Esurfing-go README](https://github.com/DreamwareN/Esurfing-go)底部的说明  
+注意，如果你无法在认证前获取到网络或难以访问GitHub，请提前[下载Esurfing-go核心](https://github.com/DreamwareN/Esurfing-go/releases)手动上传  
 ![p1](/image/p1.png "界面展示")
 
 ## 构建
