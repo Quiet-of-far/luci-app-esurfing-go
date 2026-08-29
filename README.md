@@ -2,7 +2,7 @@
 
 以 [Esurfing-go](https://github.com/DreamwareN/Esurfing-go) 项目为核心的 OpenWrt LuCI App
 
-> 2026.8.30 [Esurfing-go](https://github.com/DreamwareN/Esurfing-go) 由于未知原因原项目在前一段时间已被作者设为 Private，不巧前些天 WYU 的认证发生部分变动，紧急更新见 [Esurfing-go](https://github.com/Quiet-of-far/Esurfing-go)
+> 2026.8.30 [Esurfing-go](https://github.com/DreamwareN/Esurfing-go) 由于未知原因原项目在前一段时间已被作者设为 Private，不巧前些天 WYU 的认证发生部分变动，紧急更新见 [Esurfing-go](https://github.com/Quiet-of-far/Esurfing-go)  
 > 下个版本的核心在线安装链接将会指向 [Esurfing-go](https://github.com/Quiet-of-far/Esurfing-go)，目前用户先可自行上传最新核心
 
 提供开箱即用的web界面
